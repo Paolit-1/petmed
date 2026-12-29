@@ -1,7 +1,9 @@
 # PetMed
+
 Historial médico de mascotas hecho con Flutter. Los datos se guardan en el dispositivo.
 
 ## Diagrama descriptivo
+
 ```mermaid
 flowchart TD
   A[Inicio de la app] --> B[Mascotas]
@@ -15,16 +17,23 @@ flowchart TD
 ```
 
 ## Pruebas manuales
-| Caso | Resultado esperado | Resultado obtenido |
-|---|---|---|
-| Agregar mascota | Aparece en el selector | |
-| Agregar vacuna futura | Se muestra como Próxima | |
-| Marcar como hecho | Cambia a Al día | |
-| Filtrar por Cita | Solo se ven citas | |
-| Cerrar y abrir la app | Los datos se conservan | |
+
+| Caso                  | Resultado esperado      | Resultado obtenido                              |
+| --------------------- | ----------------------- | ----------------------------------------------- |
+| Agregar mascota       | Aparece en el selector  | ![alt text](image.png) ![alt text](image-1.png) |
+| Agregar vacuna futura | Se muestra como Próxima | ![alt text](image-2.png)                        |
+| Marcar como hecho     | Cambia a Al día         | ![alt text](image-3.png)                        |
+| Filtrar por Cita      | Solo se ven citas       | ![alt text](image-4.png)                        |
+| Cerrar y abrir la app | Los datos se conservan  | ![alt text](image-5.png)                        |
 
 ## Capturas de pantalla
-Pendientes.
+
+![alt text](image.png) ![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
 
 ## Ejecutar
+
 `flutter create --platforms=android .` y después `flutter run`.
